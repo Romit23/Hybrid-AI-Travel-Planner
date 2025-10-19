@@ -1,0 +1,10 @@
+NEO4J_URI = ""
+NEO4J_USER = "neo4j"
+NEO4J_PASSWORD = ""
+
+PINECONE_API_KEY = "" # your Pinecone API key
+PINECONE_ENV = ""   # example
+PINECONE_INDEX_NAME = ""
+PINECONE_VECTOR_DIM = 384     
+
+GROQ_API_KEY = ""
